@@ -8,6 +8,16 @@
 
 ---
 
+
+### Proyectos destacados
+
+- [Pedemonte Digital Twin](https://github.com/Frasquito3/PedemonteDigitalTwin_v2) — Simulación y optimización logística.
+- [Optimización evolutiva de CNN](https://github.com/LucaTvl/Hyperparameters-Optimization) — Inteligencia artificial y algoritmos genéticos.
+- [SIGMA-LA](https://github.com/SIGMA-LA) — Sistema de gestión y seguimiento de obras.
+- [UpSkill](https://github.com/upskill-team) — Plataforma de aprendizaje virtual.
+
+---
+
 ### GitHub Orbit
 
 <div align="center">
